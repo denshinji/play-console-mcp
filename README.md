@@ -2,6 +2,8 @@
 
 <!-- mcp-name: io.github.denshinji/play-console-mcp -->
 
+[![Google Play Console MCP server](https://mcprush.com/badge/denshinji-google-play-console-mcp/card.svg)](https://mcprush.com/to/denshinji-google-play-console-mcp?ref=badge)
+
 An MCP server for the Google Play Console: store listings, icon, feature graphic, screenshots, app bundle releases, staged rollouts, testers, user reviews, Android vitals (crash and ANR rates and issues), and a read-only view of in-app products and subscriptions. It runs over stdio and works with Claude Code or any other MCP client.
 
 It is built to be safe to hand to an AI agent:
